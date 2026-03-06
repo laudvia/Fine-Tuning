@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+experiments/artifacts/*
+!experiments/artifacts/.gitkeep
+models/*.onnx
+models/*.pth
